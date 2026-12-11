@@ -20,7 +20,8 @@ wallpapers/
 .pki/nssdb
 .pyenv
 .tmux/plugins/tpm
-Documents
+Documents/*
+!Documents/opencode-plugin
 Downloads
 go/pkg/mod
 images

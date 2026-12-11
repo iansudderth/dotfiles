@@ -1,0 +1,29 @@
+{
+  "name": "opencode-comment-watcher",
+  "version": "0.1.0",
+  "description": "Watches files for Aider-style AI comments (AI!, AI?, @AI) and sends them to an opencode session",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "jest",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@opencode/plugin": "^2.4.2",
+    "es-toolkit": "^1.53.2",
+    "ignore": "^7.0.17"
+  },
+  "devDependencies": {
+    "@swc/core": "^1.16.22",
+    "@swc/jest": "^0.2.39",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^26.6.11",
+    "jest": "^30.5.2",
+    "typescript": "^7.0.2"
+  }
+}
