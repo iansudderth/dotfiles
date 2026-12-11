@@ -1,0 +1,299 @@
+{
+  "active": "sp09f7450696d475fdfccd47577832b3d9",
+  "spaces": {
+    "sp09f7450696d475fdfccd47577832b3d9": "tb171495fe20dc39ec3bbf5280d9433399",
+    "sp260e31b5f4e5c367cccb79b2b0c64a0b": "tb2fb50e574121a0931c1cfbed5f40bfdf",
+    "sp2d768011b68f0ace9cd3656a0c412310": "tb8d69a6e253b6ccaef193ec071d609f38",
+    "sp343aaf517d00dd6525479d352677b81a": "tb7699dbe393933c39fdf05c9764259dec",
+    "sp56db39daa02179c0d391117a04bc1cac": "tbcc1739f7fe8d0e1d35b66064de1673bd",
+    "spa0ad7baca09675b7a6ec209cb6cf063a": "tb9bf89d965f21b091fa541c52c6d5a9c6"
+  },
+  "tabs": {
+    "tb1185cf6a1bc463ceb799b6006309f350": {
+      "focused": "pd8b3d05521cdc5407737ef2275e2fb88",
+      "before": [],
+      "zoomed": null,
+      "settled": null
+    },
+    "tb171495fe20dc39ec3bbf5280d9433399": {
+      "focused": "p3296a034bbd0e8dd536a7ba4419ce1e0",
+      "before": [],
+      "zoomed": null,
+      "settled": null
+    },
+    "tb21307f1dfef5b688a6c21e789626ef66": {
+      "focused": "p11baa9e07aaf3f52b1830d6a964389c4",
+      "before": [],
+      "zoomed": null,
+      "settled": null
+    },
+    "tb2fb50e574121a0931c1cfbed5f40bfdf": {
+      "focused": "p5686e5f7aaf4f356eeb30b561ad7482c",
+      "before": [],
+      "zoomed": null,
+      "settled": null
+    },
+    "tb47d41694460d5eb9024cd33d16fb03d3": {
+      "focused": "p52d0e87735428b4c987db6c35a52e13c",
+      "before": [],
+      "zoomed": null,
+      "settled": null
+    },
+    "tb5b04559627e26c4557a77a5371fdb881": {
+      "focused": "pf62d08fbd16bf9fe900eab70e1154b6b",
+      "before": [],
+      "zoomed": null,
+      "settled": null
+    },
+    "tb7699dbe393933c39fdf05c9764259dec": {
+      "focused": "p55637bbcd0b533b57bcb9056f6cc3cfd",
+      "before": [],
+      "zoomed": null,
+      "settled": null
+    },
+    "tb8d69a6e253b6ccaef193ec071d609f38": {
+      "focused": "p40dcef0d9536da0863a03f01011abab0",
+      "before": [],
+      "zoomed": null,
+      "settled": null
+    },
+    "tb8eb088cc4fd6f843223c2b02dde7c55c": {
+      "focused": "p99a70388ce0803cbb71b14574c02abe5",
+      "before": [],
+      "zoomed": null,
+      "settled": null
+    },
+    "tb9bf89d965f21b091fa541c52c6d5a9c6": {
+      "focused": "p26f384773945b2d3bd25c48e656259e1",
+      "before": [],
+      "zoomed": null,
+      "settled": null
+    },
+    "tbbc42734bc395143c10b8ffef101dc1a1": {
+      "focused": "p3b13d280577e471bb1a52448d387a1aa",
+      "before": [],
+      "zoomed": null,
+      "settled": null
+    },
+    "tbc92043cdb88d08faff213c7878b62fa3": {
+      "focused": "p4f4dbc365d45e06c07d2c9829be6f886",
+      "before": [],
+      "zoomed": null,
+      "settled": null
+    },
+    "tbcc1739f7fe8d0e1d35b66064de1673bd": {
+      "focused": "pf75cfbb033924f4239f8f8b2206ea258",
+      "before": [],
+      "zoomed": null,
+      "settled": null
+    }
+  },
+  "recent": [
+    {
+      "name": "zz-startup-test",
+      "folder": "/tmp/opencode/startup-test"
+    }
+  ],
+  "attention": {
+    "t1": {
+      "word": "idle",
+      "seen": true
+    },
+    "t10": {
+      "word": null,
+      "seen": true
+    },
+    "t11": {
+      "word": null,
+      "seen": true
+    },
+    "t12": {
+      "word": null,
+      "seen": true
+    },
+    "t13": {
+      "word": null,
+      "seen": true
+    },
+    "t14": {
+      "word": null,
+      "seen": true
+    },
+    "t15": {
+      "word": "idle",
+      "seen": true
+    },
+    "t16": {
+      "word": null,
+      "seen": true
+    },
+    "t17": {
+      "word": null,
+      "seen": true
+    },
+    "t18": {
+      "word": "idle",
+      "seen": true
+    },
+    "t19": {
+      "word": null,
+      "seen": true
+    },
+    "t1b": {
+      "word": null,
+      "seen": true
+    },
+    "t1c": {
+      "word": null,
+      "seen": true
+    },
+    "t1d": {
+      "word": null,
+      "seen": true
+    },
+    "t1f": {
+      "word": null,
+      "seen": true
+    },
+    "t1g": {
+      "word": "idle",
+      "seen": true
+    },
+    "t1h": {
+      "word": null,
+      "seen": true
+    },
+    "t1j": {
+      "word": null,
+      "seen": true
+    },
+    "t1k": {
+      "word": "idle",
+      "seen": true
+    },
+    "t1m": {
+      "word": null,
+      "seen": true
+    },
+    "t1n": {
+      "word": null,
+      "seen": true
+    },
+    "t1p": {
+      "word": "idle",
+      "seen": true
+    },
+    "t1q": {
+      "word": null,
+      "seen": true
+    },
+    "t1r": {
+      "word": null,
+      "seen": true
+    },
+    "t1s": {
+      "word": "idle",
+      "seen": true
+    },
+    "t1t": {
+      "word": null,
+      "seen": true
+    },
+    "t1v": {
+      "word": null,
+      "seen": true
+    },
+    "t1w": {
+      "word": "idle",
+      "seen": true
+    },
+    "t1x": {
+      "word": null,
+      "seen": true
+    },
+    "t1y": {
+      "word": "idle",
+      "seen": true
+    },
+    "t1z": {
+      "word": null,
+      "seen": true
+    },
+    "t2": {
+      "word": null,
+      "seen": true
+    },
+    "t20": {
+      "word": null,
+      "seen": true
+    },
+    "t21": {
+      "word": "working",
+      "seen": true
+    },
+    "t22": {
+      "word": null,
+      "seen": true
+    },
+    "t23": {
+      "word": "idle",
+      "seen": true
+    },
+    "t24": {
+      "word": null,
+      "seen": true
+    },
+    "t25": {
+      "word": null,
+      "seen": true
+    },
+    "t26": {
+      "word": "idle",
+      "seen": true
+    },
+    "t27": {
+      "word": "idle",
+      "seen": true
+    },
+    "t28": {
+      "word": "idle",
+      "seen": true
+    },
+    "t29": {
+      "word": null,
+      "seen": true
+    },
+    "t2b": {
+      "word": null,
+      "seen": true
+    },
+    "t3": {
+      "word": null,
+      "seen": true
+    },
+    "t4": {
+      "word": null,
+      "seen": true
+    },
+    "t5": {
+      "word": null,
+      "seen": true
+    },
+    "t6": {
+      "word": null,
+      "seen": true
+    },
+    "t7": {
+      "word": null,
+      "seen": true
+    },
+    "t8": {
+      "word": null,
+      "seen": true
+    },
+    "t9": {
+      "word": null,
+      "seen": true
+    }
+  }
+}

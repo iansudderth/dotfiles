@@ -1,0 +1,163 @@
+2026-11-08T04:12:42.663747Z  INFO herdr::api::server: api server listening path=/home/iansudderth/.config/herdr/herdr.sock
+2026-11-08T04:12:42.666183Z  INFO herdr::persist::io: session file is missing event="persist.restore" subsystem="persist" outcome="missing" path=/home/iansudderth/.config/herdr/session.json
+2026-11-08T04:12:42.666274Z  INFO herdr::app: using pane scrollback configuration pane_scrollback_limit_bytes=10000000
+2026-11-08T04:12:42.745486Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-08T04:12:42.746328Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=1 rows=40 cols=119 scrollback_limit_bytes=10000000
+2026-11-08T04:12:42.747710Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=1 pid=255434
+2026-11-08T04:12:42.747893Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w1" pane_id=1
+2026-11-08T04:12:42.747898Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w1"
+2026-11-08T04:12:42.747902Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-11-08T04:12:42.747908Z  INFO herdr::server::headless::bootstrap: created startup workspace cwd=/home/iansudderth
+2026-11-08T04:12:42.747971Z  INFO herdr::server::headless: client protocol socket listening path=/home/iansudderth/.config/herdr/herdr-client.sock
+2026-11-08T04:12:42.748012Z  INFO herdr::server::headless::bootstrap: herdr server started api_socket=/home/iansudderth/.config/herdr/herdr.sock client_socket=/home/iansudderth/.config/herdr/herdr-client.sock
+2026-11-08T04:12:42.748217Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="server" outcome="started" pid=255406
+2026-11-08T04:12:42.999800Z  INFO herdr::server::headless: client connected client_id=2 cols=139 rows=41 cell_width_px=17 cell_height_px=39 surface_active=true render_encoding=SemanticFrame
+2026-11-08T04:12:47.764833Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/home/iansudderth/.config/herdr/session.json backup_path=/home/iansudderth/.config/herdr/session-snapshots/session-000000000000000000001794111167762122290-255406-0.json
+2026-11-08T04:12:47.764916Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/iansudderth/.config/herdr/session.json workspaces=1
+2026-11-08T04:13:39.503832Z  INFO herdr::server::headless: client detached client_id=2
+2026-11-08T15:28:44.652967Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-08T15:58:44.655005Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-09T01:37:57.898451Z  INFO herdr::server::headless: client connected client_id=4 cols=139 rows=40 cell_width_px=17 cell_height_px=39 surface_active=true render_encoding=SemanticFrame
+2026-11-09T01:39:04.900841Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=2 rows=40 cols=138 scrollback_limit_bytes=10000000
+2026-11-09T01:39:04.902763Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=2 pid=334290
+2026-11-09T01:39:04.902825Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-11-09T01:39:09.917425Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/home/iansudderth/.config/herdr/session.json backup_path=/home/iansudderth/.config/herdr/session-snapshots/session-000000000000000000001794188349916191039-255406-0.json
+2026-11-09T01:39:09.917458Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/iansudderth/.config/herdr/session.json workspaces=1
+2026-11-09T01:39:44.346877Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=3 rows=40 cols=138 scrollback_limit_bytes=10000000
+2026-11-09T01:39:44.348392Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=3 pid=335019
+2026-11-09T01:39:44.348532Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w2" pane_id=3
+2026-11-09T01:39:44.348537Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w2"
+2026-11-09T01:39:44.348539Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-11-09T01:39:49.361253Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/iansudderth/.config/herdr/session.json workspaces=2
+2026-11-09T01:41:14.609697Z  INFO herdr::pane: agent changed pane=3 previous_agent=None agent=Some(OpenCode) process=opencode pgid=Some(335295)
+2026-11-09T01:41:46.012104Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w2"
+2026-11-09T01:41:46.012142Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-11-09T01:41:51.026086Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/iansudderth/.config/herdr/session.json workspaces=2
+2026-11-09T01:41:51.987164Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w2"
+2026-11-09T01:41:51.987187Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-11-09T01:41:56.993190Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/iansudderth/.config/herdr/session.json workspaces=2
+2026-11-09T01:42:14.588361Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=4 rows=40 cols=138 scrollback_limit_bytes=10000000
+2026-11-09T01:42:14.590007Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=4 pid=335413
+2026-11-09T01:42:14.590100Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t2"
+2026-11-09T01:42:19.604892Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/iansudderth/.config/herdr/session.json workspaces=2
+2026-11-09T01:52:04.332129Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-09T01:52:35.396193Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-11-09T01:52:35.396235Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-11-09T01:52:36.982714Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t2"
+2026-11-09T01:52:36.982784Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t2"
+2026-11-09T01:52:41.996098Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/iansudderth/.config/herdr/session.json workspaces=2
+2026-11-09T01:53:09.966947Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-11-09T01:53:09.966993Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-11-09T01:53:14.979410Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/iansudderth/.config/herdr/session.json workspaces=2
+2026-11-09T01:54:26.280661Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=5 rows=38 cols=66 scrollback_limit_bytes=10000000
+2026-11-09T01:54:26.282395Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=5 pid=337795
+2026-11-09T01:54:26.282490Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-11-09T01:54:29.840338Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-11-09T01:54:29.840365Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-11-09T01:54:34.851633Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/home/iansudderth/.config/herdr/session.json backup_path=/home/iansudderth/.config/herdr/session-snapshots/session-000000000000000000001794189274841691389-255406-0.json
+2026-11-09T01:54:34.853506Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/iansudderth/.config/herdr/session.json workspaces=2
+2026-11-09T01:54:40.891747Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-11-09T01:54:40.891769Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-11-09T01:54:45.574408Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-11-09T01:54:46.956549Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t2"
+2026-11-09T01:54:46.956615Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t2"
+2026-11-09T01:54:51.970727Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/iansudderth/.config/herdr/session.json workspaces=2
+2026-11-09T01:55:07.381030Z  INFO herdr::server::headless: client detached client_id=4
+2026-11-09T02:22:04.975630Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-09T02:39:10.448225Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-11-09T02:39:10.448737Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-11-09T02:52:04.975832Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-09T18:00:30.732053Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-09T18:30:31.134975Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-13T22:49:37.063195Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-13T23:19:38.540042Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-25T02:48:59.223474Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-25T03:18:59.224494Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-25T11:57:53.190917Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-25T12:27:54.550188Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-26T00:46:58.256508Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-26T01:16:58.257835Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-26T01:46:58.258656Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-26T09:43:13.813311Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-11-26T09:43:13.814627Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-11-26T10:08:23.392504Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-26T10:38:23.880225Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-26T10:43:49.740926Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-11-26T10:43:49.742147Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-11-26T10:44:04.177591Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:server:reload-config" method="server.reload_config" changes_ui=true
+2026-11-26T10:44:04.178818Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:server:reload-config" method="server.reload_config"
+2026-11-26T12:52:59.610618Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-26T13:22:59.611709Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-26T13:52:59.612131Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-26T14:14:45.282168Z  INFO herdr::platform::linux::shutdown: host shutdown requested; preserving session before pane termination
+2026-11-26T14:14:45.282407Z  INFO herdr::server::headless::lifecycle: server shutdown initiated reason=host shutdown
+2026-11-26T14:14:45.332527Z  INFO herdr::server::headless::lifecycle: completing server shutdown
+2026-11-26T14:14:45.335461Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/home/iansudderth/.config/herdr/session.json backup_path=/home/iansudderth/.config/herdr/session-snapshots/session-000000000000000000001795702485333365362-255406-0.json
+2026-11-26T14:14:45.340894Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/iansudderth/.config/herdr/session.json workspaces=2
+2026-11-26T14:14:45.340955Z  INFO herdr::server::headless: headless server exiting
+2026-11-26T14:14:45.345131Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=5 status="ExitStatus { code: 1, signal: None }"
+2026-11-26T14:14:45.353800Z  INFO herdr::pane: pane session terminated pane=5 pid=337795 signal=Hangup
+2026-11-26T14:14:45.360427Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=1 status="ExitStatus { code: 1, signal: None }"
+2026-11-26T14:14:45.373594Z  INFO herdr::pane: pane session terminated pane=1 pid=255434 signal=Hangup
+2026-11-26T14:14:45.376307Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=3 status="ExitStatus { code: 1, signal: None }"
+2026-11-26T14:14:45.553253Z  INFO herdr::pane: pane session terminated pane=3 pid=335019 signal=Hangup
+2026-11-26T14:14:45.555516Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=4 status="ExitStatus { code: 1, signal: None }"
+2026-11-26T14:14:45.580581Z  INFO herdr::pane: pane session terminated pane=4 pid=335413 signal=Hangup
+2026-11-26T14:14:45.589129Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=2 status="ExitStatus { code: 1, signal: None }"
+2026-11-26T14:14:45.592885Z  INFO herdr::pane: pane session terminated pane=2 pid=334290 signal=Hangup
+2026-11-26T14:14:45.595483Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="server" outcome="completed" pid=255406
+2026-11-26T14:17:22.186048Z  INFO herdr::api::server: api server listening path=/home/iansudderth/.config/herdr/herdr.sock
+2026-11-26T14:17:22.194377Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=1 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-11-26T14:17:22.198911Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=1 pid=5025
+2026-11-26T14:17:22.200229Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=2 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-11-26T14:17:22.201558Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=2 pid=5028
+2026-11-26T14:17:22.202102Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=3 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-11-26T14:17:22.203318Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=3 pid=5031
+2026-11-26T14:17:22.203643Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=4 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-11-26T14:17:22.204910Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=4 pid=5034
+2026-11-26T14:17:22.205260Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=5 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-11-26T14:17:22.206491Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=5 pid=5038
+2026-11-26T14:17:22.206791Z  INFO herdr::logging: session restore evaluated event="persist.restore" subsystem="persist" outcome="ok" workspaces=2
+2026-11-26T14:17:22.206832Z  INFO herdr::app: using pane scrollback configuration pane_scrollback_limit_bytes=10000000
+2026-11-26T14:17:22.373924Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-26T14:17:22.375658Z  INFO herdr::server::headless::bootstrap: restored session already has workspaces; ignoring startup cwd cwd=/home/iansudderth
+2026-11-26T14:17:22.376336Z  INFO herdr::server::headless: client protocol socket listening path=/home/iansudderth/.config/herdr/herdr-client.sock
+2026-11-26T14:17:22.376877Z  INFO herdr::server::headless::bootstrap: herdr server started api_socket=/home/iansudderth/.config/herdr/herdr.sock client_socket=/home/iansudderth/.config/herdr/herdr-client.sock
+2026-11-26T14:17:22.377740Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="server" outcome="started" pid=5001
+2026-11-26T14:17:22.396101Z  INFO herdr::server::headless: client connected client_id=2 cols=54 rows=41 cell_width_px=17 cell_height_px=39 surface_active=true render_encoding=SemanticFrame
+2026-11-26T14:17:29.985228Z  INFO herdr::server::headless: client detached client_id=2
+2026-11-26T14:47:22.376369Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-26T15:17:22.377351Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-26T15:47:22.378916Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-26T23:35:32.076978Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-27T00:05:32.078906Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-27T00:35:32.853984Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-27T01:05:32.855710Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-27T01:35:32.857169Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-27T02:05:32.858945Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-27T02:35:32.860545Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-27T03:05:32.861073Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-27T03:35:32.863205Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-27T04:05:32.864938Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-27T04:35:32.866601Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-28T00:48:33.037004Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-28T01:18:33.486799Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-28T01:48:33.487754Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-28T02:18:33.488854Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-28T02:48:33.489465Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-28T03:18:33.490617Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-28T03:48:33.492134Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-28T04:18:33.493998Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-28T12:00:56.791609Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-28T12:30:56.792653Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-28T13:50:06.248580Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-28T23:43:42.127527Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-29T00:13:42.129711Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-29T00:43:42.131211Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-29T01:13:42.132179Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-29T01:43:42.133277Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-29T02:13:42.134269Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-29T02:43:42.135948Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-29T03:13:42.136941Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-11-29T03:43:42.138042Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-12-10T04:21:07.055567Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"

@@ -1,0 +1,12 @@
+2026-11-08T04:12:42.763382Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=255405
+2026-11-08T04:12:42.763467Z  INFO herdr::client: connecting to server path=/home/iansudderth/.config/herdr/herdr-client.sock
+2026-11-08T04:12:42.999766Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-08T04:13:39.504459Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=255405
+2026-11-09T01:37:57.802837Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=333820
+2026-11-09T01:37:57.802861Z  INFO herdr::client: connecting to server path=/home/iansudderth/.config/herdr/herdr-client.sock
+2026-11-09T01:37:57.898438Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-09T01:55:07.381682Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=333820
+2026-11-26T14:17:22.385662Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=5000
+2026-11-26T14:17:22.385955Z  INFO herdr::client: connecting to server path=/home/iansudderth/.config/herdr/herdr-client.sock
+2026-11-26T14:17:22.396332Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-11-26T14:17:29.985429Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=5000

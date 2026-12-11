@@ -1,0 +1,210 @@
+{
+  "nodes": {
+    "panel-body": {
+      "active": "changes"
+    }
+  },
+  "theme": {
+    "light": "paper",
+    "dark": "noctalia"
+  },
+  "file": {
+    "id": "root",
+    "cloned_from": {
+      "name": "main",
+      "version": "0.1.13"
+    },
+    "type": "row",
+    "children": [
+      {
+        "id": "sidebar",
+        "type": "column",
+        "children": [
+          {
+            "id": "brand",
+            "type": "block",
+            "content": {
+              "mod": "tui-workspace-chrome"
+            },
+            "size": {
+              "px": 34.0
+            },
+            "window_drag": true
+          },
+          {
+            "id": "sidebar-lists",
+            "type": "column",
+            "children": [
+              {
+                "id": "spaces",
+                "type": "block",
+                "content": {
+                  "mod": "tui-spaces"
+                },
+                "size": {
+                  "weight": 1.0
+                },
+                "min": 90.0
+              },
+              {
+                "id": "agents",
+                "type": "block",
+                "content": {
+                  "mod": "tui-agents"
+                },
+                "size": {
+                  "weight": 1.0
+                },
+                "min": 90.0
+              }
+            ]
+          },
+          {
+            "id": "sidebar-footer",
+            "type": "block",
+            "content": {
+              "mod": "tui-workspace-chrome",
+              "props": {
+                "footer": true
+              }
+            },
+            "size": {
+              "px": 60.0
+            }
+          }
+        ],
+        "size": {
+          "px": 240.0
+        },
+        "min": 44.0,
+        "max": 480.0,
+        "background": "chrome",
+        "resizable": false
+      },
+      {
+        "id": "work",
+        "type": "column",
+        "children": [
+          {
+            "id": "tabs",
+            "type": "block",
+            "content": {
+              "mod": "tui-tabs"
+            },
+            "size": {
+              "px": 30.0
+            },
+            "window_drag": true
+          },
+          {
+            "id": "work-body",
+            "type": "row",
+            "children": [
+              {
+                "id": "main",
+                "type": "block",
+                "content": {
+                  "tab": "active",
+                  "pane": {
+                    "header": {
+                      "content": {
+                        "mod": "tui-pane"
+                      },
+                      "reveal": "always",
+                      "height": 30.0,
+                      "position": "top"
+                    },
+                    "background": "background",
+                    "border": {
+                      "width": 1.0,
+                      "color": "border"
+                    },
+                    "focus": {
+                      "width": 1.0,
+                      "color": "accent"
+                    },
+                    "radius": 0.0,
+                    "gap": 1.0,
+                    "lone": true
+                  }
+                }
+              },
+              {
+                "id": "panel",
+                "type": "column",
+                "children": [
+                  {
+                    "id": "panel-body",
+                    "type": "stack",
+                    "children": [
+                      {
+                        "id": "files",
+                        "type": "block",
+                        "content": {
+                          "mod": "tui-files"
+                        }
+                      },
+                      {
+                        "id": "changes",
+                        "type": "block",
+                        "content": {
+                          "mod": "tui-changes"
+                        }
+                      }
+                    ],
+                    "active": "files"
+                  }
+                ],
+                "size": {
+                  "px": 368.0
+                },
+                "min": 280.0,
+                "max": 900.0,
+                "hidden": true
+              }
+            ],
+            "padding": 0.0,
+            "gap": 0.0
+          },
+          {
+            "id": "status",
+            "type": "block",
+            "content": {
+              "mod": "tui-workspace-status"
+            },
+            "size": {
+              "px": 22.0
+            }
+          }
+        ],
+        "resizable": false
+      }
+    ],
+    "background": "canvas",
+    "font_size": 14.0,
+    "ui_font": "JetBrains Mono",
+    "terminal_padding": [
+      6.0,
+      8.0
+    ],
+    "divider": {
+      "width": 1.0,
+      "color": "border"
+    },
+    "floating": [
+      {
+        "id": "startup",
+        "content": {
+          "mod": "tui-startup"
+        },
+        "edge": "bottom",
+        "align": "start"
+      }
+    ],
+    "titlebar": "none",
+    "traffic_lights": [
+      12.0,
+      16.0
+    ]
+  }
+}
